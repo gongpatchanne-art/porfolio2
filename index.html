@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+   <h2>welcome to my portfolio</h2>
+  <img src="papsone.jpg" class="profile-img">
+  <h1>Hello, I'm GONG PATCHANNE PAPASIAN</h1>
+  <h3>Frontend Developer</h3>
+  <button onclick="scrollToProjects()">View My Work</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a frontend development student passionate about building modern websites.
+    I study Computer Science and aim to become a professional frontend engineer.
+  </p>
+</section>
+<hr>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Technical Skills</h2>
+
+  <div class="skills-container">
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">GitHub</div>
+    <div class="skill-card">Responsive Design</div>
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="project">
+    <img src="pp4.png" alt="Student Registration System">
+    <h2>Student Registration System</h2>
+    <p>System for registering students using HTML, CSS, JS</p>
+    <a href="https://github.com/gongpatchanne-art/porfolio/blob/main/index.html">View Project</a>
+  </div>
+
+  <div class="project">
+    <img src="pp2.jpg" alt="Calculator App">
+    <h2>Calculator App</h2>
+    <p>JavaScript calculator with DOM manipulation</p>
+     <a href="https://github.com/gongpatchanne-art/porfolio/blob/main/index.html">View Project</a>
+    
+  </div>
+
+  <div class="project">
+    <img src="pp1.png" alt="Portfolio Website">
+    <h2>Portfolio Website</h2>
+    <p>This personal portfolio project</p>
+     <a href="https://github.com/gongpatchanne-art/porfolio/blob/main/index.html">View Project</a>
+  </div>
+
+</section>
+
+<!-- GPA CALCULATOR -->
+<section id="calculator">
+  <h2>GPA Calculator</h2>
+<div class="calcul">
+  <input type="text" id="course" placeholder="Course name">
+  <input type="number" id="marks" placeholder="Marks">
+
+  <button onclick="addCourse()">Add Course</button>
+
+  <ul id="course-list"></ul>
+
+  <button onclick="calculateGPA()">Calculate GPA</button>
+
+  <h3 id="result"></h3>
+</div>
+
+</section>
+
+<!-- CV -->
+<div id="cv">
+  <h2>My CV</h2>
+
+  <a href="CV.pdf" download>
+    <button>Download CV</button>
+  </a>
+</div>
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form >
+    <div class="conta">
+    <input type="text" id="name" placeholder="Your name">
+
+    <input type="email" id="email" placeholder="Your email">
+
+    <textarea id="message" placeholder="Message" ></textarea>
+
+    <button type="submit">Send</button>
+</div>
+  </form>
+
+</section>
+
+<!-- FOOTER -->
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

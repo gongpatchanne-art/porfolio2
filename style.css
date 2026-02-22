@@ -1,0 +1,247 @@
+
+body {
+    background-color: black;
+  font-family: Arial;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #333;
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar li {
+  margin-left: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.navbar a:hover {
+  color: blue;
+  transform: scale(1.05);
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: #f4f4f4;
+}
+
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+#skills{
+    color: white;
+}
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+ 
+}
+
+.skill-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 12px;
+  background-color: #ccc;
+}
+#projects{
+    color: white;
+    display: flex;
+    flex-direction: row;
+}
+#projects img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.project {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 10px;
+    border-radius: 12px;
+    width: 300px;
+    height: auto;
+}
+.project a{
+  text-decoration: none;
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+ 
+}
+.project a:hover {
+  background-color: darkblue;
+   transform: scale(1.05);
+  }
+
+#about h2 {
+    color: white;
+
+}
+#about p {
+    color: white;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}   
+
+input, textarea {
+  display: block;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+}
+#calculator{
+    color: white;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    width: 280px;
+    height: auto;
+    float: left;
+    margin-left: 35%;
+}
+.calcul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.calcul input {
+    width: 100%;
+    height: auto;
+    margin: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
+.calcul button {
+    width: 80%;
+    height: auto;
+    border-radius: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+#cv {
+    color: white;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    width: 280px;
+    height: auto;
+    float: left;
+    margin-left: 15%;
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+}
+#contact{
+    color: white;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    width: 280px;
+    height: auto;
+    float: left;
+    margin-left: 15%;
+    margin-top: 40px;
+}
+.conta{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.conta input {
+    width: 100%;
+    height: auto;
+    margin: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
+textarea{
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+    margin: 10px;
+}
+button{
+    border-radius: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+footer {
+  background: #ccc;
+  color: white;
+  padding: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+  .navbar ul {
+   
+    flex-direction: column;
+    align-items: center;
+
+  }
+  #projects {
+    flex-direction: column;
+    padding: 30px;
+  }
+  #calculator {
+    width: 70%;
+    margin-left: 20px;
+    padding: 30px;
+  }
+  .calcul{
+    width: 80%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  #cv{
+    width: 70%;
+    margin-left: 20px;
+    padding: 30px;
+  }
+    #contact{
+      width: 70%;
+      margin-left: 20px;
+      padding: 30px;
+    }
+
+  .skills-container {
+    flex-direction: column;
+  }
+
+
+}
